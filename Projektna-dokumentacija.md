@@ -17,7 +17,7 @@ Tehnologije koje se koriste u izradi projekta su:
 
 U svrhu izrade našeg projektnog zadatka, odlučili smo se za primjenu vodopadnog modela razvoja. On se sastoji od 5 fazi, kao što i možemo vidjeti na donjoj slici.
 
-![](https://github.com/avulic/Ineffable_Test/tree/dokumentacija/dokumentacija/Vodopadni_Model.png)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/Vodopadni_Model.png)
 
 U prvoj faza definiraju se zahtjevi. Potom slijedi faza dizajna, tj. oblikovanja sustava. Nakon nje dolazi glavna faza, faza implementacije gdje se implementiraju pojedini dijelovi sustava i sklapaju u funkcionalnu cjelinu. Na kraju imamo verifikaciju, odnosno testiranje te održavanje sustava.
  
@@ -34,14 +34,14 @@ Link za detaljniji uvid u metodu, odnosno njezine pojedine faze: http://www.umsl
 
 Na sljedećoj slici prikazat ćemo tijek izrade projekta, odnosno gantogram.
 
-![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/ganto_no1.PNG)
-![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/ganto_no2.PNG)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/chart_no1.PNG)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/chart_no2.PNG)
 
 Također ćemo prikazati popis svih aktivnosti na projektu, njihovo trajanje te članove koje su sudjelovali u njihovoj izradi.
 
-![](https://github.com/avulic/Ineffable_Test/tree/dokumentacija/dokumentacija/ganto_no1.PNG)
-![](https://github.com/avulic/Ineffable_Test/tree/dokumentacija/dokumentacija/ganto_no2.PNG)
-![](https://github.com/avulic/Ineffable_Test/tree/dokumentacija/dokumentacija/ganto_no3.PNG)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/ganto_no1.PNG)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/ganto_no2.PNG)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/ganto_no3.PNG)
 
 ## 5. Troškovi
 
