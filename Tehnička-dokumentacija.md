@@ -49,9 +49,9 @@ Korištene su i sljedeće komponente:
 <br /> <br /> <br /> <br /> <br />
 
 ### Class Dijagram
-![](https://github.com/foivz/r18075/blob/dokumentacija/dokumentacija/Class.jpg)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/Class.jpg)
 ###
-![](https://github.com/foivz/r18075/blob/dokumentacija/dokumentacija/Dijagram_klasa_Matija.jpg)
+![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/Dijagram_klasa_Matija.jpg)
 
 ### Dijagram komponenata
 ![](https://github.com/avulic/Ineffable_Test/blob/dokumentacija/dokumentacija/Dijagram_komponenata.jpg)
